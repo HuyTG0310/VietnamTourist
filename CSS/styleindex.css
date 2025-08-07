@@ -1,0 +1,149 @@
+/* HEADER */
+/* chia  bố cục header nằm ngang*/
+.contentHeader {
+    display: flex;
+}
+
+/* chia độ rộng cho từng ô div của header theo đề bài */
+.contentLogo {
+    width: 15%;
+}
+
+.contentMenu {
+    width: 45%;
+    margin-left: 15%;
+}
+
+.contentSearch {
+    width: 40%;
+}
+
+/* chỉnh độ rộng của ảnh */
+.contentLogo img {
+    width: 50%;
+    margin-left: 25%;
+}
+
+/* hiển thị menu nằm ngang, bỏ dấu . */
+.contentMenu ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 4%;
+}
+
+/* bỏ gạch chân trong menu */
+.contentMenu ul li a {
+    text-decoration: none;
+    color: rgb(4, 144, 144);
+}
+
+/* chỉnh nút search màu đen chữ trắng */
+.contentSearch form button {
+    background-color: black;
+    color: white;
+}
+
+/* di chuyển form cho đúng vị trí */
+.contentSearch form {
+    margin-top: 4%;
+    margin-left: 50%;
+}
+/* FINISH HEADER */
+
+
+/* FIRST DETAIL */
+.detailFirst {
+    display: flex;
+}
+
+.detailFirst .left {
+    width: 65%;
+}
+
+.detailFirst .right {
+    width: 35%;
+}
+
+.detailFirst .left img {
+    margin-left: 6%;
+    width: 93%;
+    height: 520px;
+}
+
+.detailFirst .right h1 {
+    margin-left: 4%;
+    margin-top: 1%;
+    font-size: 30px;
+    color: rgb(4, 144, 144);
+}
+
+.rightImg1 {
+    display: flex;
+    padding-bottom: 3%;
+}
+
+.rightImg1Img img {
+    width: 50%;
+    margin-left: 8%;
+}
+
+.rightImg1Info {
+    margin-left: -22%;
+    margin-top: -3%;
+}
+
+.rightImg2 {
+    display: flex;
+    padding-bottom: 3%;
+}
+
+.rightImg2Img img {
+    width: 50%;
+    margin-left: 8%;
+}
+
+.rightImg2Info {
+    margin-left: -22%;
+    margin-top: -3%;
+}
+
+.rightImg3 {
+    display: flex;
+    padding-bottom: 3%;
+}
+
+.rightImg3Img img {
+    width: 50%;
+    margin-left: 8%;
+}
+
+.rightImg3Info {
+    margin-left: -22%;
+    margin-top: -3%;
+}
+
+.rightImg4 {
+    display: flex;
+}
+
+.rightImg4Img img {
+    width: 50%;
+    margin-left: 8%;
+}
+
+.rightImg4Info {
+    margin-left: -22%;
+    margin-top: -3%;
+    width: 60%;
+    text-align: justify;
+}
+
+.price {
+    color: orange;
+}
+/* FINISH FIRST DETAIL */
+
+
+/* Cách mình làm tốn thời gian quá do đặt tên từng class với đặt luôn cho img,
+trong khi img khỏi đặt chỉ cần đặt cho đoạn văn bản là được */
